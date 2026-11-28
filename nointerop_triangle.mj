@@ -3,6 +3,7 @@ import "io" from 'std';
 import "math" from 'std';
 import "ui" from 'std';
 
+// this is a windows example, so naturally it would be windows constructs (Linux and MacOS MJ have different constructs)
 class nointerop_triangle {
     // short example
     int WIDTH = 1920;
@@ -18,7 +19,7 @@ class nointerop_triangle {
     os->display()->RESULT(self->hr_) = SAFE_RELEASE->x; 
 
     if (os->FAILED(os->display()->RESULT(self->hr_))) {
-        os->DisplayBox(msg, "DX12 ERROR", null, os->DisplayBox->MB_ICONERROR);
+        os->DisplayBox(msg, "GRAPHICS ERROR", null, os->DisplayBox->MB_ICONERROR);
     };
 
     // <------------>
