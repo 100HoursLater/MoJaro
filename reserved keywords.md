@@ -17,6 +17,11 @@
 - `base`
 - `if` & `else if` & `else`
 - `for`
+- `null`
+- `extends`
+- `throw`
+- `true`
+- `false`
 
 ------
 ### Special Restricted:
