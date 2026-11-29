@@ -96,27 +96,7 @@ class nointerop_triangle {
 
     alloc(sizeof(defintion));
 
-    fn windowProc() {
-
-        if (msg) {
-            if (os->Window_Destroy) {
-                os->running = false;
-                os->PQM(0);
-                return 0;
-            };
-
-            if (os->input->keyboard->KEYDOWN('esc')) {
-                if ( == os->input->VK_ESCAPE) {
-                    os->DestroyWindow(0);
-                };
-            };
-
-            return 0;
-        };
-
-        return os->display->Window(hwnd, wparam, lparam);
-
-    };
+    fn windowProc();
 
     alloc(sizeof(windowProc));
 
