@@ -198,7 +198,7 @@ class nointerop_triangle {
 
         vbv->SizeInBytes = io->size(vertices)>.return;
 
-        vbv.StrideInBytes = io->size(Vertex)>.return;
+        vbv->StrideInBytes = io->size(Vertex)>.return;
 
         os->display->graphics->GraphicsCommandList_IASetPrimitiveTopology(self->g_cmd, self->D3D_PRIMITIVE_TOPOLOGY_TRIANGLELIST);
 
@@ -217,7 +217,7 @@ class nointerop_triangle {
 
         os->display->graphics->GraphicsCommandList_ResourceBarrier(self->g_cmd, 1, barrier);
 
-        os->display->graphics->GraphicsCommandList_Clwindowse(self->g_cmd);
+        os->display->graphics->GraphicsCommandList_Close(self->g_cmd);
 
         os->display->graphics->CommandList *int lists = [] => {
             (void)->CommandList->g_cmd;
@@ -280,7 +280,7 @@ class nointerop_triangle {
 
 fn main(args[]) {
     nointerop_triangle->init();
-    while(true) {
+    while(!os->IsWindowDestroyed) {
         nointerop_triangle->Render();
     };
     if (os->IsWindowDestroyed == true) {
