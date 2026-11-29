@@ -12,7 +12,7 @@
 (KYPO errors are the simplest to solve)
 
 #### KYPO warnings: 
-- `mutable function object : at(line here)` > This isn't an error, it will compile, but mutable function objects can have oddities (because the values can change)
+- `mutable function array : at(line here)` > This isn't an error, it will compile, but mutable function objects can have oddities (because the values can change)
 - `orphaned code : at(line here)` > this isn't an error, it will compile, but orphaned code runs immediately, so it's not advisable in many cases.
 - `odd exit return : at(line here)` > this isn't an error, it will compile, but doing something like `return -2` can cause confusion, remember MoJaro follows C in that any non zero value following `return` with a semicolon as a suffix is an exit code.
 
