@@ -1,0 +1,23 @@
+// MetaJaro has no imports
+
+
+typename<example()=>{
+
+    /*a typename is a metatype, a metatype can be used by normal MoJaro Files and it is public/global*/
+
+}>;
+
+template<T: example> {
+    /*a template is a global function in which when called runs whatever is inside of the template, the name is the identifer of that specifc template*/
+
+};
+
+constructor example() {
+    /*a constructor is a special function type which when called at the top of a MaJaro file defines how it should construct the code at runtime*/
+
+    construct.variables[int auto int : [32]]; // this automatically constructs an int to an int32, being that int is 16 bit default
+    construct.functions[fn auto float fn]; // this is a pretty dumb example but it automatically constructs a function to be a float function
+    construct.allocation[alloc().inside !sizeof]; // this code nullifies the size of rule for allocation at runtime which means you can now type alloc(things to alloc here) without sizeof
+    construct.allocation[] // very dumb example but it automatically makes alloc a float type... which breaks the code, so footgun!
+
+};
