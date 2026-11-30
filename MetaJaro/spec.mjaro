@@ -18,6 +18,6 @@ constructor example() {
     construct.variables[int auto int : [32]]; // this automatically constructs an int to an int32, being that int is 16 bit default
     construct.functions[fn auto float fn]; // this is a pretty dumb example but it automatically constructs a function to be a float function
     construct.allocation[alloc().inside !sizeof]; // this code nullifies the size of rule for allocation at runtime which means you can now type alloc(things to alloc here) without sizeof
-    construct.allocation[] // very dumb example but it automatically makes alloc a float type... which breaks the code, so footgun!
+    construct.allocation[alloc() auto float] // very dumb example but it automatically makes alloc a float type... which breaks the code, so footgun!
 
 };
