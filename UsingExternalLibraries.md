@@ -13,8 +13,8 @@ as such it would be as simple as:
     "mojaro.compiler.path": "C:/ProgramData/MoJaroRuntime/bin",
     "mojaro.compiler.binary": "mjc.exe",
     "mojaro.code.env_file": "vsc.env",
-    "mojaro.interop.headers": [
-        "physics.h"
+    "mojaro.internal.package": [
+        "physics.mj"
     ]
 
 
