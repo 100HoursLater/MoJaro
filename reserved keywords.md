@@ -22,6 +22,9 @@
 - `throw`
 - `true`
 - `false`
+- `while`
+- `switch`
+- `void`
 
 ------
 ### Special Restricted:
