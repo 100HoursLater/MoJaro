@@ -9,7 +9,7 @@ class AABB {
 
     alloc(sizeof(StructAABB));
 
-    bool fn aabb_from_point(Box = StructAABB->box, Points = StructAABB->points, int : [32] count) {
+    bool fn aabb_from_point(Box = StructAABB->box, Points = StructAABB->points, int count : [32]) {
 
         if (Box == null || Points == null || count == 0) {return false};
 
