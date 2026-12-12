@@ -11,11 +11,12 @@ import "os" from 'std';
 fn main(args[]) {
     io->print(msg,"Hello, World");
     return 0;
-}
+};
 
 // operators 
 = // assignment
-== // comparison>
+== // comparison
+!= // not equal 
 + // addition
 - // subtraction 
 * // multiply 
@@ -37,22 +38,21 @@ fn main(args[]) {
 ++ // increment
 -- // decrement
 self // self always points to the immediate construct you are currently inside.
-base // base always points to the immediate parent construct you are currently inside.
-; // semicolon : Statement/block terminator
+base // base always point to the immediate parent construct you are currently inside of.
 
-class MyClass : private {} // file level access of this class 
+class MyClass : private {}; // file level access of this class 
 
-class myClass : public {} // exported and accessible (similar to import system of JS/TS)
+class myClass : public {}; // exported and accessible (similar to import system of JS/TS)
 
-struct MyStruct : private {} // file level access of this struct 
+struct MyStruct : private {}; // file level access of this struct 
 
-struct myStruct : public {} // exported and accessible 
+struct myStruct : public {}; // exported and accessible 
 
-// class inheritence 
+// inheritence 
 
 class MyNewClass extends MyClass {
 
-}
+};
 
 // property structs (also known as mutation struct)
 // anonymous/global
@@ -163,9 +163,9 @@ f->regexp(const string = [/cdbfg/]->()=>{
 // all strings have text based operations including at 
 
 if ("fuck" == f->at(-1)) {
-    throw errno_t; 
     io->err(msg, "NO SWEARING!!!");
     f->replaceAll('fuck', "f***");
+    throw errno_t;
 }; // as an example
 
 // for loops
@@ -194,7 +194,7 @@ fn MyInFileFunction() {
   // do something
 };
 
-serial->encode(int array_1 : [64] = {MyInFileClass>.return;}, int array_2 : [64] = {MyExternalClass>.return;}>()=>{
+serial->encode(int array_1 : [64] = [MyInFileFunction()>.return;], int array_2 : [64] = [MyExternalFunction()>.return;]>()=>{
   serial->share(array_1 + array_2);
   serial->decode(=>{
      if (!array_1 || array_1 == null) {
@@ -246,7 +246,7 @@ fn MyAppUI(int myUi = ui()) {
    myUi->button(self->size[50%], self->position[left], self->inst_name(const string name = "MyButton1")>(name)=>{
 
     self->button_is_hittable = true; 
-    self->button_action = web->sendTo(msg,'https://www.google.com'); 
+    self->button_action = web()->sendTo(msg,'https://www.google.com'); 
     self->hover_action = self->button_shadow(self->drop[40], self->color[ #000000]), os->display->tooltip(msg,"I am a google button");
     self->button_text_front(msg, name, "BUTTON");
     alloc(sizeof(name));
@@ -271,6 +271,6 @@ enum T {
 };
 
 
-I && T = I 
+I && T = I;
 
 
