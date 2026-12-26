@@ -1,5 +1,6 @@
 import "io" from 'std';
 import "prim" from 'std';
+import "enum" from 'std';
 
 class player : private {
 
@@ -50,6 +51,7 @@ class player : private {
     alloc(sizeof(calcPoints));
 
     bool fn manual(KeyIwant = "") {
+        alloc(sizeof(KeyIwant));
         io->poll(self->INPUT_DEVICE_0, 'HID\VID_046D', 'PID_C36B'>(base->KeyIwant)=>{
             io->low->bitshift(base->args(prim->any)>(base->KeyIwant)=>{
                 self->bit[base->KeyIwant * self->state(self->_CHANGED_ >> self->_PRESSED_)+(base->KeyIwant = 1, base->KeyIwant>.return)];
@@ -62,8 +64,9 @@ class player : private {
         } else if (!base->KeyIwant.at(5) == "{prim.char}") {
             return false;
         };
-        // by the way, this was already abstracted away via either input->keyboard_mouse(); or os->input->device_poll();
+        // by the way, this was already abstracted via either input->keyboard_mouse(); or os->input->device_poll();
     };
+    alloc(sizeof(manual));
 
     fn main() {
         if (manual("K") == true) {
