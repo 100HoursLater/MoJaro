@@ -43,7 +43,7 @@ class player : private {
     alloc(sizeof(calcSpeed));
 
     fn calcPoints(iii = base->info) {
-        for(int x = iii->points; x <= 100; x++) {
+        for(iii->points; iii->points <= 100; iii->points++) {
             io->print(msg,"Point's Added", iii->points);
         };
         return iii;
