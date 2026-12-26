@@ -59,7 +59,7 @@ class player : private {
             });
         });
 
-        if (base->KeyIwant.at(5) == "{prim.char}") {
+        if (base->KeyIwant->at(5) == "{prim.char}") {
             return true;
         } else if (!base->KeyIwant.at(5) == "{prim.char}") {
             return false;
