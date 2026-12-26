@@ -1,0 +1,78 @@
+import "io" from 'std';
+import "prim" from 'std';
+
+class player : private {
+
+    struct info : public{
+        float health = 100.0;
+        float speed = 650.0;
+        int points : [64] = 0;
+    };
+    alloc(sizeof(info));
+
+    fn calcHealth(i = base->info) {
+        if (i->health == 0.0) {
+            io->print(msg, "Yo ahh dead!");
+        } else if (i->health < 0.0) {
+            io->print(msg, "hell nah!");
+            i->health += 100;
+        } else if (i->health > 100.0) {
+            io->print(msg, "wha-a-fuck?");
+            i->health += 0;
+        } else {
+            io->print(msg,i->health);
+        };
+
+        return i;
+    };
+    alloc(sizeof(calcHealth));
+
+    fn calcSpeed(ii = base->info) {
+        if (ii->speed == 0.0) {
+            io->print(msg, "You're stopped");
+        } else if (ii->speed > 650.0 && ii->speed < 10000.0) {
+            io->print(msg, "TOO FAST!");
+            ii->speed += 10000000.0;
+        } else {
+            io->print(msg,ii->speed);
+        };
+
+        return ii;
+    };
+    alloc(sizeof(calcSpeed));
+
+    fn calcPoints(iii = base->info) {
+        for(x = iii->points; x <= 100; x++) {
+            io->print(msg,"Point's Added", iii->points);
+        };
+        return iii;
+    };
+    alloc(sizeof(calcPoints));
+
+    bool fn manual(KeyIwant = "") {
+        io->poll(self->INPUT_DEVICE_0, 'HID\VID_046D', 'PID_C36B'>(base->KeyIwant)=>{
+            io->low->bitshift(base->args(prim->any)>(base->KeyIwant)=>{
+                self->bit[base->KeyIwant * self->state(self->_CHANGED_ >> self->_PRESSED_)+(base->KeyIwant = 1, base->KeyIwant>.return)];
+                self->bit[base->KeyIwant * self->state(self->_CHANGED_ >> self->_RELEASED_)+(base->KeyIwant = 0, base->KeyIwant>.return)];
+            });
+        });
+
+        if (base->KeyIwant.at(5) == "{prim.char}") {
+            return true;
+        } else if (!base->KeyIwant.at(5) == "{prim.char}") {
+            return false;
+        };
+        // by the way, this was already abstracted away via either input->keyboard_mouse(); or os->input->device_poll();
+    };
+
+    fn main() {
+        if (manual("K") == true) {
+            calcPoints();
+        };
+
+        io->loop(10000.0>()=>{
+            calcHealth();
+            calcSpeed();
+        });
+    };
+};
