@@ -61,7 +61,7 @@ class player : private {
 
         if (base->KeyIwant->at(5) == "{prim->char}") {
             return true;
-        } else if (!base->KeyIwant.at(5) == "{prim->char}") {
+        } else if (!base->KeyIwant->at(5) == "{prim->char}") {
             return false;
         };
         // by the way, this was already abstracted via either input->keyboard_mouse(); or os->input->device_poll();
