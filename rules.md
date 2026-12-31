@@ -37,7 +37,7 @@ Side:
 ```
 // name property struct 
 struct O* Property((Prop_Name)+(MyClass)=>{
-  (void)->/*Some value and operation*/;
+  (void)./*Some value and operation*/;
 });
 ```
 
@@ -169,17 +169,17 @@ Modulo Operator (%) has one purpose, has the same sign as the dividend
 -----
 
 ### Causal/Access Pointer
- Access Pointer (->) has one purpose and it's the same as dot-notation 
+ Access Pointer (.) has one purpose and it's the same as dot-notation 
 
  ```
  fn MyFuction(int i = 0, int u = 0) {
-  return self->i;
-  return self->u;
+  return self.i;
+  return self.u;
  };
 
 fn MyOtherFunction() {
- MyFunction()->i; 
- MyFunction()->u;
+ MyFunction().i; 
+ MyFunction().u;
 }
 ```
 -----
@@ -252,12 +252,12 @@ Self keyword (self) has one purpose and that is self always points to the immedi
 
 ``` 
 fn myFuction(int x = 10) {
- self->x; // self is the function (myFuction)
+ self.x; // self is the function (myFuction)
   fn MyFunction(int u = 10) {
-   self->u; // self is the function (MyFunction)
-   return self->u; // MyFunction
+   self.u; // self is the function (MyFunction)
+   return self.u; // MyFunction
   }
-  return self->x; // myFuction
+  return self.x; // myFuction
 }
 ```
 
@@ -272,12 +272,12 @@ class myclass {
 int MYINT;
 float MYFLOAT;
 fn myfunction() {
- int myfavint = base->MYINT; // points to myclass
- float myfavfloat = base->MYFLOAT; // points to myclass
+ int myfavint = base.MYINT; // points to myclass
+ float myfavfloat = base.MYFLOAT; // points to myclass
  fn myotherfunction() {
- int continue = base->myfavint // points to myfunction
+ int continue = base.myfavint // points to myfunction
   struct mystruct {
-   base->continue; // points to myotherfunction
+   base.continue; // points to myotherfunction
   };
  };
 };
@@ -299,7 +299,7 @@ fn myFunction(int u = 10) {
 };
 
 fn MyOtherFunction() {
- myFunction()->u;
+ myFunction().u;
 };
 ```
 
