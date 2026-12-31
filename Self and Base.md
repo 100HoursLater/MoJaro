@@ -16,11 +16,11 @@
 #### base
 ```
 class MyClass extends MyBaseClass {
- base->x; // points to MyBaseClass
+ base.x; // points to MyBaseClass
  int y = 10;
 
  fn MyFunction() {
-  base->y; // points to MyClass
+  base.y; // points to MyClass
  };
 };
 ```
@@ -30,8 +30,8 @@ class MyClass extends MyBaseClass {
 class MyClass extends MyBaseClass {
  int y = 10;
  fn MyFunction(int x = 10) {
-   self->x; // refers to MyFunction
+   self.x; // refers to MyFunction
  };
-self->y; // refers to MyClass
+self.y; // refers to MyClass
 };
 ```
