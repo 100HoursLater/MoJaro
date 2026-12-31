@@ -7,7 +7,6 @@
 - `missing semicolon : at(line here)` > this means you forgot a semicolon (statement or block)
 - `missing import : [import here]` > this means you used a construct you haven't imported (like os)
 - `invalid construct : at(line here) did you mean [correct construct]?` > this means you used a construct for say Linux on a windows installation
-- `. has no meaning : at(line here), did you mean '->'?`
 
 (KYPO errors are the simplest to solve)
 
